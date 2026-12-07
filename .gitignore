@@ -1,0 +1,46 @@
+# ---------------- data / outputs / weights (large, never commit) ----------------
+/dataset
+/dataset/
+/data/
+/log/
+/logs/
+/runs/
+/pretrained/
+/pretrained
+/checkpoints/
+viz/
+viz_*/
+*.pth
+*.pt
+*.ckpt
+*.npz
+*.npy
+*.h5
+*.hdf5
+*.pkl
+events.out.tfevents.*
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.7z
+
+# generated point clouds / meshes (vgtk's anchor files are required and kept)
+*.ply
+*.obj
+!vgtk/vgtk/data/**/*.ply
+
+# ---------------- build artefacts ----------------
+__pycache__/
+*.py[cod]
+*.so
+*.o
+*.egg-info/
+build/
+dist/
+
+# ---------------- editors / OS ----------------
+.vscode/
+.idea/
+*.swp
+.DS_Store
